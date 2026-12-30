@@ -32,7 +32,7 @@ resource "aws_vpc" "example" {
 }
 
 resource "aws_subnet" "drill" {
-  vpc_id     = aws_vpc.exmaple.id
+  vpc_id     = aws_vpc.example.id
   cidr_block = "10.0.1.0/24"
 
   tags = {
