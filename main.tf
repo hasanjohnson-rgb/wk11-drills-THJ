@@ -30,3 +30,12 @@ resource "aws_vpc" "example" {
     "Push" = "1"
   }
 }
+
+resource "aws_subnet" "drill" {
+  vpc_id     = aws_vpc.exmaple.id
+  cidr_block = "10.0.1.0/24"
+
+  tags = {
+    Name = "wk11-drills-subnet"
+  }
+}
